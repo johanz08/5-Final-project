@@ -1,4 +1,7 @@
+
 # CIS 5 Final Project
+
+**Johan Zuniga**
 
 CIS 5 (Programming Concepts and Methodology I), Moreno Valley College, Fall 2026.
 
@@ -51,36 +54,74 @@ In Visual Studio on Windows, open the `.cpp` file and use **Local Windows Debugg
 
 ## README Write-Up
 
-In this README, add a short explanation written in your own words. State what your program does, which course topics it uses, and paste a sample run from a session you actually completed.
+### Student Records
 
-The sample session below is only an illustration of format. Your program will differ.
+My program stores three students' names, ID numbers, and GPAs. It allows the user to list all students, search for a student by ID, and see which students qualify for honors with a GPA of 3.50 or higher.
 
-```
-Name: Ada Lee
-Score: 91.5
-Name: Ben
-Score: 78
-Name: Cy
-Score: 64.25
+I used variables, strings, an array of structs, loops, and if/else statements throughout my program. Functions perform different tasks, a pointer helps find a student by ID, and a reference allows the program to print student information without copying it. I used `cin` and `cout` for input and output, `setw` to keep the columns aligned, and `cctype` to accept uppercase and lowercase menu choices.
 
-Name      Score
-Ada Lee    91.5
-Ben        78.0
-Cy         64.2
-Wrote report.txt
-```
+### My Sample Run
 
-Example write-up:
+```text
+Student Records
+L - List all students
+S - Search by student ID
+H - Show honors students
+Q - Quit
+Choose an option: l
 
-```
-This program reads three names and scores, prints a table that lines up, and writes the same table to a file. setw and left/right set the columns. A struct holds each row. A pointer is used to update a count. I used getline so a name can have a space.
+Name                      ID     GPA
+Sam Lee                 1001    3.80
+Alex Garcia             1002    3.40
+Mia Torres              1003    3.50
+
+Student Records
+L - List all students
+S - Search by student ID
+H - Show honors students
+Q - Quit
+Choose an option: s
+Enter student ID: 1002
+
+Name                      ID     GPA
+Alex Garcia             1002    3.40
+
+Student Records
+L - List all students
+S - Search by student ID
+H - Show honors students
+Q - Quit
+Choose an option: s
+Enter student ID: 9999
+Student not found.
+
+Student Records
+L - List all students
+S - Search by student ID
+H - Show honors students
+Q - Quit
+Choose an option: h
+
+Honors students (GPA 3.50 or higher)
+
+Name                      ID     GPA
+Sam Lee                 1001    3.80
+Mia Torres              1003    3.50
+
+Student Records
+L - List all students
+S - Search by student ID
+H - Show honors students
+Q - Quit
+Choose an option: q
+Goodbye!
 ```
 
 ## Demo Video
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** _add your link here_
+**Demo video link:** *add your link here*
 
 ## Submission
 
@@ -90,8 +131,8 @@ Submit two links in the Canvas Week 16 assignment titled **Final**: the URL of y
 
 The final is worth 300 points: 150 points for the code and 150 points for the video.
 
-| Criterion | Points |
-|-----------|-------:|
+| **Criterion** | **Points** |
+| --- | --- |
 | Code that meets the requirements | 150 |
 | Video explanation | 150 |
 
